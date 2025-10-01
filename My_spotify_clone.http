@@ -1,0 +1,6 @@
+@My_spotify_clone_HostAddress = http://localhost:5036
+
+GET {{My_spotify_clone_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
